@@ -1,0 +1,24 @@
+{
+  "name": "daytonajs-rules",
+  "version": "0.0.1",
+  "description": "Validate and transform data objects",
+  "homepage": "https://github.com/miketerry-org/daytonajs-rules#readme",
+  "bugs": {
+    "url": "https://github.com/miketerry-org/daytonajs-rules/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miketerry-org/daytonajs-rules.git"
+  },
+  "license": "MIT",
+  "author": "Mike Terry",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_ENV=development nodemon index.js --watch .",
+    "test": "NODE_ENV=testing jest --watch"
+  },
+  "devDependencies": {
+    "daytonajs-say": "^0.0.1"
+  }
+}
